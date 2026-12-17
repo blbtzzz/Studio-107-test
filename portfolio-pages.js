@@ -160,7 +160,7 @@ if (!page || !media) {
   document.title = `${page.short} — Studio 107`;
   const disciplineNav = disciplineLinks.map(item => `
     <a href="${item[1]}" ${item[0] === pageKey ? 'class="active" aria-current="page"' : ''}>
-      <span>${item[2]}</span><strong>${item[3]}</strong><b>↗</b>
+      <span>${item[2]}</span><strong>${item[3]}</strong><b><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19L19 5M5 5H19V19"/></svg></b>    
     </a>`).join('');
 
   let mediaSections = '';
